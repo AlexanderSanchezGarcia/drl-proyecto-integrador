@@ -1,0 +1,20 @@
+# Python / entorno
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS / editores
+.DS_Store
+.vscode/
+.idea/
+
+# Claude Code (local)
+.claude/settings.local.json
+
+# Resultados pesados (los pesos finales de models/*.pt SÍ se versionan)
+results/videos/
+runs/
+*.mp4
+*.gif
+models/breve/
