@@ -6,6 +6,11 @@ Proyecto escolar por equipo: implementar, entrenar, evaluar y demostrar un agent
 CartPole). Entrega: **un solo notebook** `notebooks/proyecto_integrador.ipynb` + pesos en
 `models/`. Fecha límite: **lunes 14 de diciembre de 2026, 18:00**. Vale 30 % del curso.
 
+**Cambio (10 dic):** se canceló la defensa presencial; el profesor solo revisará lo subido.
+El notebook debe entregarse **ejecutado, con todas sus salidas** (entrenamiento real, evaluación,
+gráficas, recuperación de pesos y demo en video/fotogramas) y con explicaciones suficientes para
+que se entienda sin exposición. El usuario es nuevo en RL: explicarle siempre cada parte.
+
 - Instrucciones y rúbrica originales: `docs/referencia/TSIA_7AV2_Proyecto_Integrador_Instrucciones_y_Rubrica.docx`
 - Análisis del documento, checklist y calendario: `docs/03_documento_y_rubrica.md`
 - Propuestas de entorno (recomendada: **LunarLander-v3 + DQN en PyTorch**): `docs/02_propuestas.md`
@@ -33,8 +38,15 @@ En este proyecto se puede usar **`/orchestration`** (skill de Orca) para delegar
 **Gemini** como agente *worker* de Orca y recibir su resultado de vuelta. Ejemplos de uso:
 - "/orchestration pídele a Gemini que revise la sección 2 (PEAS y MDP) contra la documentación de LunarLander y reporte errores"
 - "/orchestration que Gemini haga una revisión independiente del código DQN (objetivo TD, red objetivo, evaluación)"
-- "/orchestration que Gemini redacte preguntas de defensa a partir del notebook"
+- "/orchestration que Gemini (Antigravity) revise que el notebook se entienda sin explicación oral"
 
-Notas: el agente se indica con su id de Orca (`--agent gemini`); el worker corre en su propio
-worktree/terminal de Orca. Útil como **segunda opinión** o para trabajo en paralelo; las
-decisiones finales y los resultados reales se verifican aquí.
+Notas:
+- **Usar `--agent antigravity`, no `--agent gemini`.** Desde el 10 dic, Gemini CLI rechaza el login
+  con cuenta personal ("This client is no longer supported for Gemini Code Assist for individuals…
+  migrate to Antigravity"). Antigravity (`agy`, instalado en `~/.local/bin/agy`) usa modelos
+  Gemini y funciona como worker estructurado de Orca. Orca además detecta Gemini CLI 0.54.0
+  (demasiado viejo para el modo chat) aunque en la terminal hay 0.73.0.
+- La primera vez en una carpeta, el agente puede pedir "trust folder" y autenticación: eso lo
+  responde el usuario en la terminal de Orca, no Claude.
+- Para revisiones, pedir explícitamente **solo lectura** en el spec (el worker comparte el workspace).
+- El worker es una **segunda opinión**; las decisiones finales y los resultados reales se verifican aquí.

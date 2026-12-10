@@ -1,0 +1,401 @@
+episodio,semilla,retorno,pasos,desenlace,exito,politica
+0,10000,270.7138176066032,229,aterrizaje,True,DQN mejor
+1,10001,288.2864129490563,217,aterrizaje,True,DQN mejor
+2,10002,305.48205890118646,233,aterrizaje,True,DQN mejor
+3,10003,257.6007143435179,224,aterrizaje,True,DQN mejor
+4,10004,266.78217742384015,244,aterrizaje,True,DQN mejor
+5,10005,252.34573242837538,239,aterrizaje,True,DQN mejor
+6,10006,285.30519093340496,244,aterrizaje,True,DQN mejor
+7,10007,279.31676296496124,245,aterrizaje,True,DQN mejor
+8,10008,254.28104606886762,246,aterrizaje,True,DQN mejor
+9,10009,287.8834443541354,199,aterrizaje,True,DQN mejor
+10,10010,299.41562462661614,252,aterrizaje,True,DQN mejor
+11,10011,290.4324029578495,220,aterrizaje,True,DQN mejor
+12,10012,286.622731370511,250,aterrizaje,True,DQN mejor
+13,10013,309.9893069471673,239,aterrizaje,True,DQN mejor
+14,10014,271.7242280654004,220,aterrizaje,True,DQN mejor
+15,10015,250.34488308416695,273,aterrizaje,True,DQN mejor
+16,10016,242.9671640520015,258,aterrizaje,True,DQN mejor
+17,10017,293.09685962637536,188,aterrizaje,True,DQN mejor
+18,10018,268.6177628053788,246,aterrizaje,True,DQN mejor
+19,10019,251.19372935188804,233,aterrizaje,True,DQN mejor
+20,10020,297.3279306108345,205,aterrizaje,True,DQN mejor
+21,10021,312.36285691024443,209,aterrizaje,True,DQN mejor
+22,10022,261.21401280360277,246,aterrizaje,True,DQN mejor
+23,10023,242.3961381779824,271,aterrizaje,True,DQN mejor
+24,10024,308.31771442799976,197,aterrizaje,True,DQN mejor
+25,10025,272.38178724566666,225,aterrizaje,True,DQN mejor
+26,10026,231.16056836467874,270,aterrizaje,True,DQN mejor
+27,10027,274.01855235144774,259,aterrizaje,True,DQN mejor
+28,10028,252.69544518879917,266,aterrizaje,True,DQN mejor
+29,10029,274.16814738411017,227,aterrizaje,True,DQN mejor
+30,10030,267.18289442733646,263,aterrizaje,True,DQN mejor
+31,10031,251.41239748582905,261,aterrizaje,True,DQN mejor
+32,10032,297.47496372984403,188,aterrizaje,True,DQN mejor
+33,10033,292.8478680164655,203,aterrizaje,True,DQN mejor
+34,10034,291.7397888174621,202,aterrizaje,True,DQN mejor
+35,10035,298.9492965627882,244,aterrizaje,True,DQN mejor
+36,10036,277.27443509095104,239,aterrizaje,True,DQN mejor
+37,10037,276.29217181903374,179,aterrizaje,True,DQN mejor
+38,10038,278.5415588516783,248,aterrizaje,True,DQN mejor
+39,10039,282.8324655685927,254,aterrizaje,True,DQN mejor
+40,10040,303.3939475190235,210,aterrizaje,True,DQN mejor
+41,10041,269.5105924274624,250,aterrizaje,True,DQN mejor
+42,10042,266.30117099679967,275,aterrizaje,True,DQN mejor
+43,10043,270.29791029403054,641,aterrizaje,True,DQN mejor
+44,10044,268.9341615960569,248,aterrizaje,True,DQN mejor
+45,10045,293.7825892024335,243,aterrizaje,True,DQN mejor
+46,10046,258.11945834695643,233,aterrizaje,True,DQN mejor
+47,10047,310.42903047154755,205,aterrizaje,True,DQN mejor
+48,10048,279.1773349896949,208,aterrizaje,True,DQN mejor
+49,10049,66.02426867955552,172,choque/salida,False,DQN mejor
+50,10050,292.06062101040754,207,aterrizaje,True,DQN mejor
+51,10051,311.3208298373675,189,aterrizaje,True,DQN mejor
+52,10052,245.23799532901026,242,aterrizaje,True,DQN mejor
+53,10053,276.08672195495683,266,aterrizaje,True,DQN mejor
+54,10054,275.6415968173311,178,aterrizaje,True,DQN mejor
+55,10055,279.18149784245423,236,aterrizaje,True,DQN mejor
+56,10056,223.50651552807108,290,aterrizaje,True,DQN mejor
+57,10057,307.09344007635866,245,aterrizaje,True,DQN mejor
+58,10058,261.83768454055513,247,aterrizaje,True,DQN mejor
+59,10059,242.49712078888206,241,aterrizaje,True,DQN mejor
+60,10060,250.8993967506513,249,aterrizaje,True,DQN mejor
+61,10061,291.31480231662755,238,aterrizaje,True,DQN mejor
+62,10062,277.8184577184121,189,aterrizaje,True,DQN mejor
+63,10063,263.0852428749122,273,aterrizaje,True,DQN mejor
+64,10064,247.65438976457241,255,aterrizaje,True,DQN mejor
+65,10065,201.26418261298156,1000,tiempo agotado,True,DQN mejor
+66,10066,272.2057239690621,252,aterrizaje,True,DQN mejor
+67,10067,254.54711785944465,256,aterrizaje,True,DQN mejor
+68,10068,245.06370276556314,235,aterrizaje,True,DQN mejor
+69,10069,284.9566225975283,788,aterrizaje,True,DQN mejor
+70,10070,276.6277365239279,216,aterrizaje,True,DQN mejor
+71,10071,282.48014905364516,244,aterrizaje,True,DQN mejor
+72,10072,241.0974560650457,222,aterrizaje,True,DQN mejor
+73,10073,281.0718367881795,276,aterrizaje,True,DQN mejor
+74,10074,282.74009726867814,239,aterrizaje,True,DQN mejor
+75,10075,260.92944346239665,233,aterrizaje,True,DQN mejor
+76,10076,266.7989731054497,261,aterrizaje,True,DQN mejor
+77,10077,296.39889514766026,199,aterrizaje,True,DQN mejor
+78,10078,302.3729884371278,260,aterrizaje,True,DQN mejor
+79,10079,317.1173141035698,203,aterrizaje,True,DQN mejor
+80,10080,304.8886785163729,228,aterrizaje,True,DQN mejor
+81,10081,73.89559304722883,125,choque/salida,False,DQN mejor
+82,10082,242.29806438471863,287,aterrizaje,True,DQN mejor
+83,10083,254.02537717583442,269,aterrizaje,True,DQN mejor
+84,10084,271.4909252443143,197,aterrizaje,True,DQN mejor
+85,10085,273.34356758415294,230,aterrizaje,True,DQN mejor
+86,10086,291.5681261301286,207,aterrizaje,True,DQN mejor
+87,10087,269.32710205111897,225,aterrizaje,True,DQN mejor
+88,10088,265.83229912974815,224,aterrizaje,True,DQN mejor
+89,10089,279.4889355936163,218,aterrizaje,True,DQN mejor
+90,10090,249.34779205836531,267,aterrizaje,True,DQN mejor
+91,10091,264.00346585765686,229,aterrizaje,True,DQN mejor
+92,10092,303.00130258902067,250,aterrizaje,True,DQN mejor
+93,10093,309.05530332145327,253,aterrizaje,True,DQN mejor
+94,10094,306.4690667201947,238,aterrizaje,True,DQN mejor
+95,10095,240.93999247890278,265,aterrizaje,True,DQN mejor
+96,10096,231.77312747397798,280,aterrizaje,True,DQN mejor
+97,10097,231.2495253496756,289,aterrizaje,True,DQN mejor
+98,10098,287.2583576470995,244,aterrizaje,True,DQN mejor
+99,10099,35.190473341065314,94,choque/salida,False,DQN mejor
+0,10000,246.91352349521148,326,aterrizaje,True,DQN último
+1,10001,174.16111772627806,1000,tiempo agotado,False,DQN último
+2,10002,276.13714383583863,483,aterrizaje,True,DQN último
+3,10003,136.88351707180732,1000,tiempo agotado,False,DQN último
+4,10004,121.2445388124237,1000,tiempo agotado,False,DQN último
+5,10005,124.25765881211504,1000,tiempo agotado,False,DQN último
+6,10006,270.90326183623233,304,aterrizaje,True,DQN último
+7,10007,169.7923126155465,1000,tiempo agotado,False,DQN último
+8,10008,111.18018797315793,1000,tiempo agotado,False,DQN último
+9,10009,275.8935966150132,338,aterrizaje,True,DQN último
+10,10010,313.0213347373309,182,aterrizaje,True,DQN último
+11,10011,284.402774253535,244,aterrizaje,True,DQN último
+12,10012,288.3208186783188,205,aterrizaje,True,DQN último
+13,10013,308.77911881005684,216,aterrizaje,True,DQN último
+14,10014,258.87790326521554,264,aterrizaje,True,DQN último
+15,10015,128.40667470383866,1000,tiempo agotado,False,DQN último
+16,10016,234.62957951532601,294,aterrizaje,True,DQN último
+17,10017,162.56633424212305,1000,tiempo agotado,False,DQN último
+18,10018,255.92389322829177,321,aterrizaje,True,DQN último
+19,10019,227.736539643869,352,aterrizaje,True,DQN último
+20,10020,162.50498553329703,1000,tiempo agotado,False,DQN último
+21,10021,288.94639259510893,543,aterrizaje,True,DQN último
+22,10022,245.97675942194599,342,aterrizaje,True,DQN último
+23,10023,119.3669850600812,1000,tiempo agotado,False,DQN último
+24,10024,193.0441892829435,1000,tiempo agotado,False,DQN último
+25,10025,149.15199343761597,1000,tiempo agotado,False,DQN último
+26,10026,104.508296091106,1000,tiempo agotado,False,DQN último
+27,10027,149.74132764254796,1000,tiempo agotado,False,DQN último
+28,10028,122.16864035549064,1000,tiempo agotado,False,DQN último
+29,10029,257.79208106993303,255,aterrizaje,True,DQN último
+30,10030,250.9957295866908,342,aterrizaje,True,DQN último
+31,10031,251.60535052835104,275,aterrizaje,True,DQN último
+32,10032,297.30792901149863,177,aterrizaje,True,DQN último
+33,10033,163.83016732339405,1000,tiempo agotado,False,DQN último
+34,10034,267.2754344721173,315,aterrizaje,True,DQN último
+35,10035,173.2133359878603,1000,tiempo agotado,False,DQN último
+36,10036,261.99856148396736,307,aterrizaje,True,DQN último
+37,10037,147.28167315818047,1000,tiempo agotado,False,DQN último
+38,10038,265.5592689469686,282,aterrizaje,True,DQN último
+39,10039,270.70976669516733,277,aterrizaje,True,DQN último
+40,10040,185.3836178362359,1000,tiempo agotado,False,DQN último
+41,10041,136.05097471793133,824,aterrizaje,False,DQN último
+42,10042,152.79722419681528,1000,tiempo agotado,False,DQN último
+43,10043,311.0419714634702,181,aterrizaje,True,DQN último
+44,10044,246.43519854516066,339,aterrizaje,True,DQN último
+45,10045,177.8849996279802,1000,tiempo agotado,False,DQN último
+46,10046,127.72582115060963,1000,tiempo agotado,False,DQN último
+47,10047,188.89249922957868,1000,tiempo agotado,False,DQN último
+48,10048,160.46029515346683,1000,tiempo agotado,False,DQN último
+49,10049,192.05706119323398,1000,tiempo agotado,False,DQN último
+50,10050,140.6499521487522,1000,tiempo agotado,False,DQN último
+51,10051,192.06637987220225,1000,tiempo agotado,False,DQN último
+52,10052,231.59140263596967,337,aterrizaje,True,DQN último
+53,10053,259.26753302495007,359,aterrizaje,True,DQN último
+54,10054,137.574912584491,1000,tiempo agotado,False,DQN último
+55,10055,269.292958757227,287,aterrizaje,True,DQN último
+56,10056,218.08916334460406,324,aterrizaje,True,DQN último
+57,10057,281.8582083962217,618,aterrizaje,True,DQN último
+58,10058,247.4092087074879,306,aterrizaje,True,DQN último
+59,10059,117.43451093253599,1000,tiempo agotado,False,DQN último
+60,10060,234.73875229235648,454,aterrizaje,True,DQN último
+61,10061,292.4217300328265,289,aterrizaje,True,DQN último
+62,10062,136.80460286630546,1000,tiempo agotado,False,DQN último
+63,10063,257.3796321704492,306,aterrizaje,True,DQN último
+64,10064,113.45774629464339,1000,tiempo agotado,False,DQN último
+65,10065,54.46437040136928,108,choque/salida,False,DQN último
+66,10066,252.23807372977564,338,aterrizaje,True,DQN último
+67,10067,127.03243558155911,1000,tiempo agotado,False,DQN último
+68,10068,109.7563003443899,1000,tiempo agotado,False,DQN último
+69,10069,180.6455484402209,1000,tiempo agotado,False,DQN último
+70,10070,166.66006072793806,1000,tiempo agotado,False,DQN último
+71,10071,269.71180703476284,327,aterrizaje,True,DQN último
+72,10072,112.91303153897327,1000,tiempo agotado,False,DQN último
+73,10073,266.3174937955872,375,aterrizaje,True,DQN último
+74,10074,260.6608413219027,354,aterrizaje,True,DQN último
+75,10075,150.7534539536578,1000,tiempo agotado,False,DQN último
+76,10076,236.11323629819705,444,aterrizaje,True,DQN último
+77,10077,164.30982958077868,1000,tiempo agotado,False,DQN último
+78,10078,167.4705998177762,1000,tiempo agotado,False,DQN último
+79,10079,196.8172334987109,1000,tiempo agotado,False,DQN último
+80,10080,176.9338878581006,1000,tiempo agotado,False,DQN último
+81,10081,-102.3433604040253,87,choque/salida,False,DQN último
+82,10082,240.36563922656075,261,aterrizaje,True,DQN último
+83,10083,132.7271998486887,1000,tiempo agotado,False,DQN último
+84,10084,157.40682768871915,1000,tiempo agotado,False,DQN último
+85,10085,156.4162648812068,1000,tiempo agotado,False,DQN último
+86,10086,275.38643769518035,957,aterrizaje,True,DQN último
+87,10087,134.14440050015338,1000,tiempo agotado,False,DQN último
+88,10088,241.64142135070938,311,aterrizaje,True,DQN último
+89,10089,144.76574655372053,1000,tiempo agotado,False,DQN último
+90,10090,236.5594981322936,323,aterrizaje,True,DQN último
+91,10091,135.17196171490528,1000,tiempo agotado,False,DQN último
+92,10092,180.88323350796736,1000,tiempo agotado,False,DQN último
+93,10093,190.1584186154154,1000,tiempo agotado,False,DQN último
+94,10094,172.36899817905072,1000,tiempo agotado,False,DQN último
+95,10095,113.89498003445732,1000,tiempo agotado,False,DQN último
+96,10096,112.83839047323963,1000,tiempo agotado,False,DQN último
+97,10097,115.99232795441489,1000,tiempo agotado,False,DQN último
+98,10098,277.1682483548551,329,aterrizaje,True,DQN último
+99,10099,183.69563860840432,1000,tiempo agotado,False,DQN último
+0,10000,-77.29236403603261,72,choque/salida,False,Aleatoria
+1,10001,-248.287379139719,98,choque/salida,False,Aleatoria
+2,10002,-186.3258638593809,108,choque/salida,False,Aleatoria
+3,10003,-100.76583910032576,79,choque/salida,False,Aleatoria
+4,10004,-195.8571656027275,102,choque/salida,False,Aleatoria
+5,10005,-218.23638551618603,94,choque/salida,False,Aleatoria
+6,10006,-128.62700501146543,98,choque/salida,False,Aleatoria
+7,10007,-509.64929702702545,97,choque/salida,False,Aleatoria
+8,10008,-140.1732462859178,104,choque/salida,False,Aleatoria
+9,10009,-70.61643165880847,105,choque/salida,False,Aleatoria
+10,10010,-229.78330656637016,77,choque/salida,False,Aleatoria
+11,10011,-127.12333479826191,77,choque/salida,False,Aleatoria
+12,10012,-262.31952598834704,99,choque/salida,False,Aleatoria
+13,10013,-449.2195657256348,91,choque/salida,False,Aleatoria
+14,10014,-178.49631670314233,79,choque/salida,False,Aleatoria
+15,10015,-88.19519689037388,109,choque/salida,False,Aleatoria
+16,10016,-184.83595663948222,75,choque/salida,False,Aleatoria
+17,10017,-141.0770561808474,69,choque/salida,False,Aleatoria
+18,10018,-69.64325318201676,72,choque/salida,False,Aleatoria
+19,10019,-105.05735242419087,96,choque/salida,False,Aleatoria
+20,10020,-135.67730080722356,86,choque/salida,False,Aleatoria
+21,10021,-225.90380397823247,70,choque/salida,False,Aleatoria
+22,10022,-189.94601759803237,128,choque/salida,False,Aleatoria
+23,10023,-372.8402248045285,116,choque/salida,False,Aleatoria
+24,10024,-193.1312288075564,72,choque/salida,False,Aleatoria
+25,10025,-94.80076013167239,71,choque/salida,False,Aleatoria
+26,10026,-73.33346250983737,95,choque/salida,False,Aleatoria
+27,10027,-61.47519565204628,56,choque/salida,False,Aleatoria
+28,10028,-102.93245818941776,65,choque/salida,False,Aleatoria
+29,10029,-266.3869955679974,111,choque/salida,False,Aleatoria
+30,10030,-61.518691433889686,64,choque/salida,False,Aleatoria
+31,10031,-107.35053547248533,88,choque/salida,False,Aleatoria
+32,10032,-140.3930685382424,68,choque/salida,False,Aleatoria
+33,10033,-129.96153571790103,68,choque/salida,False,Aleatoria
+34,10034,-79.4720480743025,66,choque/salida,False,Aleatoria
+35,10035,-196.43857922845626,109,choque/salida,False,Aleatoria
+36,10036,-105.08526741682901,67,choque/salida,False,Aleatoria
+37,10037,-123.62866839352593,61,choque/salida,False,Aleatoria
+38,10038,-144.1562833553463,79,choque/salida,False,Aleatoria
+39,10039,-70.75583553076225,69,choque/salida,False,Aleatoria
+40,10040,-268.4052746098203,98,choque/salida,False,Aleatoria
+41,10041,-90.12474784403649,62,choque/salida,False,Aleatoria
+42,10042,69.99208462426287,105,choque/salida,False,Aleatoria
+43,10043,-209.56592328776338,75,choque/salida,False,Aleatoria
+44,10044,-152.25547867071396,124,choque/salida,False,Aleatoria
+45,10045,-146.22159829883074,119,choque/salida,False,Aleatoria
+46,10046,-174.70338873281653,70,choque/salida,False,Aleatoria
+47,10047,-214.4539147402337,62,choque/salida,False,Aleatoria
+48,10048,-135.65278135249355,102,choque/salida,False,Aleatoria
+49,10049,-103.90441821114034,69,choque/salida,False,Aleatoria
+50,10050,-79.9601195704091,58,choque/salida,False,Aleatoria
+51,10051,-148.5656739340448,70,choque/salida,False,Aleatoria
+52,10052,-121.50822691567342,75,choque/salida,False,Aleatoria
+53,10053,-118.00461359943003,129,choque/salida,False,Aleatoria
+54,10054,-96.59860689668243,72,choque/salida,False,Aleatoria
+55,10055,-101.93907393348053,113,choque/salida,False,Aleatoria
+56,10056,-265.36276115211996,100,choque/salida,False,Aleatoria
+57,10057,-427.0952266467683,98,choque/salida,False,Aleatoria
+58,10058,-113.68714151911024,108,choque/salida,False,Aleatoria
+59,10059,-125.61717887999662,111,choque/salida,False,Aleatoria
+60,10060,-53.681223067544025,75,choque/salida,False,Aleatoria
+61,10061,-171.29098348682302,61,choque/salida,False,Aleatoria
+62,10062,-195.21128243760836,88,choque/salida,False,Aleatoria
+63,10063,-99.32519906867218,67,choque/salida,False,Aleatoria
+64,10064,-382.38151931391275,123,choque/salida,False,Aleatoria
+65,10065,-112.79581421299744,69,choque/salida,False,Aleatoria
+66,10066,-381.8778727918171,103,choque/salida,False,Aleatoria
+67,10067,-255.51901434423982,126,choque/salida,False,Aleatoria
+68,10068,-519.068649653816,128,choque/salida,False,Aleatoria
+69,10069,-181.80922293106147,83,choque/salida,False,Aleatoria
+70,10070,-170.30283959966857,83,choque/salida,False,Aleatoria
+71,10071,-227.77726006630832,123,choque/salida,False,Aleatoria
+72,10072,-122.36540740676612,84,choque/salida,False,Aleatoria
+73,10073,-351.0781719459857,106,choque/salida,False,Aleatoria
+74,10074,-324.62091095725793,97,choque/salida,False,Aleatoria
+75,10075,-149.90862021800697,109,choque/salida,False,Aleatoria
+76,10076,-434.9282039898859,120,choque/salida,False,Aleatoria
+77,10077,-122.10167134478817,66,choque/salida,False,Aleatoria
+78,10078,-270.4392583500728,144,choque/salida,False,Aleatoria
+79,10079,-125.45397438485982,65,choque/salida,False,Aleatoria
+80,10080,-176.52787499010492,109,choque/salida,False,Aleatoria
+81,10081,16.83011780841582,131,choque/salida,False,Aleatoria
+82,10082,-131.66915092780238,95,choque/salida,False,Aleatoria
+83,10083,-114.21631016781222,105,choque/salida,False,Aleatoria
+84,10084,-136.55132346589903,99,choque/salida,False,Aleatoria
+85,10085,-77.3884867679694,106,choque/salida,False,Aleatoria
+86,10086,-91.25715520039834,75,choque/salida,False,Aleatoria
+87,10087,-87.50746345380188,58,choque/salida,False,Aleatoria
+88,10088,-311.5040251173118,101,choque/salida,False,Aleatoria
+89,10089,-150.5352969232191,126,choque/salida,False,Aleatoria
+90,10090,-465.752335228575,86,choque/salida,False,Aleatoria
+91,10091,-84.35635739209619,71,choque/salida,False,Aleatoria
+92,10092,-340.5298665918991,122,choque/salida,False,Aleatoria
+93,10093,-188.22564755280945,124,choque/salida,False,Aleatoria
+94,10094,-429.1265816897771,94,choque/salida,False,Aleatoria
+95,10095,-222.11172939938265,84,choque/salida,False,Aleatoria
+96,10096,-68.73541469059398,94,choque/salida,False,Aleatoria
+97,10097,-220.67196462998024,137,choque/salida,False,Aleatoria
+98,10098,-140.14493495186042,116,choque/salida,False,Aleatoria
+99,10099,-80.44737879680395,63,choque/salida,False,Aleatoria
+0,10000,253.3041123311284,190,aterrizaje,True,Heurística
+1,10001,243.13701104035002,586,aterrizaje,True,Heurística
+2,10002,237.45431405985966,371,aterrizaje,True,Heurística
+3,10003,258.92360075724935,185,aterrizaje,True,Heurística
+4,10004,270.6092727750091,204,aterrizaje,True,Heurística
+5,10005,260.95704630098754,196,aterrizaje,True,Heurística
+6,10006,272.95374773252803,324,aterrizaje,True,Heurística
+7,10007,264.863831402997,255,aterrizaje,True,Heurística
+8,10008,260.82766770584743,195,aterrizaje,True,Heurística
+9,10009,299.80979986343993,223,aterrizaje,True,Heurística
+10,10010,314.04027062760446,220,aterrizaje,True,Heurística
+11,10011,245.2075531203531,335,aterrizaje,True,Heurística
+12,10012,241.13848032490657,273,aterrizaje,True,Heurística
+13,10013,308.11441147802896,224,aterrizaje,True,Heurística
+14,10014,275.06399178217623,188,aterrizaje,True,Heurística
+15,10015,265.0691513906027,199,aterrizaje,True,Heurística
+16,10016,257.03061249314055,181,aterrizaje,True,Heurística
+17,10017,273.9939732672981,206,aterrizaje,True,Heurística
+18,10018,278.5117017916841,176,aterrizaje,True,Heurística
+19,10019,259.5286074188439,189,aterrizaje,True,Heurística
+20,10020,296.03664755839543,223,aterrizaje,True,Heurística
+21,10021,272.4597310937279,342,aterrizaje,True,Heurística
+22,10022,269.9843552942691,208,aterrizaje,True,Heurística
+23,10023,254.15407011200764,192,aterrizaje,True,Heurística
+24,10024,279.01795393481444,235,aterrizaje,True,Heurística
+25,10025,261.73327850305185,222,aterrizaje,True,Heurística
+26,10026,246.45038561537743,194,aterrizaje,True,Heurística
+27,10027,287.4864907068384,165,aterrizaje,True,Heurística
+28,10028,269.98487970275295,179,aterrizaje,True,Heurística
+29,10029,-181.09825211214388,280,choque/salida,False,Heurística
+30,10030,289.3013288251117,176,aterrizaje,True,Heurística
+31,10031,247.3941669499933,193,aterrizaje,True,Heurística
+32,10032,277.62406759447305,203,aterrizaje,True,Heurística
+33,10033,282.78157707521905,187,aterrizaje,True,Heurística
+34,10034,267.8282711936743,171,aterrizaje,True,Heurística
+35,10035,278.664330959289,277,aterrizaje,True,Heurística
+36,10036,287.58493611061397,171,aterrizaje,True,Heurística
+37,10037,283.7937355193214,171,aterrizaje,True,Heurística
+38,10038,267.5518774438066,229,aterrizaje,True,Heurística
+39,10039,292.42044676255034,180,aterrizaje,True,Heurística
+40,10040,303.8188168630461,225,aterrizaje,True,Heurística
+41,10041,278.5405708292547,185,aterrizaje,True,Heurística
+42,10042,282.0642299677567,184,aterrizaje,True,Heurística
+43,10043,302.5235191894466,202,aterrizaje,True,Heurística
+44,10044,225.4145244480033,207,aterrizaje,True,Heurística
+45,10045,300.1080994421362,250,aterrizaje,True,Heurística
+46,10046,265.56066383280313,180,aterrizaje,True,Heurística
+47,10047,225.42523568802864,747,aterrizaje,True,Heurística
+48,10048,203.1999472934143,616,aterrizaje,True,Heurística
+49,10049,305.8578402243194,252,aterrizaje,True,Heurística
+50,10050,271.2020244937599,191,aterrizaje,True,Heurística
+51,10051,306.98739682363686,218,aterrizaje,True,Heurística
+52,10052,257.16930803467926,175,aterrizaje,True,Heurística
+53,10053,168.82179770028375,685,aterrizaje,False,Heurística
+54,10054,-198.20492928171552,264,choque/salida,False,Heurística
+55,10055,280.78801970896893,209,aterrizaje,True,Heurística
+56,10056,245.05473003838745,185,aterrizaje,True,Heurística
+57,10057,235.66225811470625,752,aterrizaje,True,Heurística
+58,10058,260.65273846162,207,aterrizaje,True,Heurística
+59,10059,253.26767077809075,200,aterrizaje,True,Heurística
+60,10060,261.95236462700234,176,aterrizaje,True,Heurística
+61,10061,295.9003352071723,164,aterrizaje,True,Heurística
+62,10062,270.74248720402,200,aterrizaje,True,Heurística
+63,10063,244.38711799680584,177,aterrizaje,True,Heurística
+64,10064,261.6850911606083,191,aterrizaje,True,Heurística
+65,10065,290.655670430028,265,aterrizaje,True,Heurística
+66,10066,257.99996794941114,249,aterrizaje,True,Heurística
+67,10067,250.31468750166704,209,aterrizaje,True,Heurística
+68,10068,251.34407749611302,199,aterrizaje,True,Heurística
+69,10069,279.4927506176794,250,aterrizaje,True,Heurística
+70,10070,246.26829353039523,241,aterrizaje,True,Heurística
+71,10071,282.0342758234352,214,aterrizaje,True,Heurística
+72,10072,250.99975389660636,183,aterrizaje,True,Heurística
+73,10073,283.91502690124844,286,aterrizaje,True,Heurística
+74,10074,244.64556301613365,451,aterrizaje,True,Heurística
+75,10075,249.9485645885822,217,aterrizaje,True,Heurística
+76,10076,264.66733190895064,208,aterrizaje,True,Heurística
+77,10077,301.94428354224465,210,aterrizaje,True,Heurística
+78,10078,312.64617874220767,240,aterrizaje,True,Heurística
+79,10079,243.28003593603475,346,aterrizaje,True,Heurística
+80,10080,304.12814751046534,257,aterrizaje,True,Heurística
+81,10081,291.94795930563157,400,aterrizaje,True,Heurística
+82,10082,256.24195553051135,180,aterrizaje,True,Heurística
+83,10083,264.83826329072417,189,aterrizaje,True,Heurística
+84,10084,194.09136680311332,328,aterrizaje,False,Heurística
+85,10085,222.4082633643979,322,aterrizaje,True,Heurística
+86,10086,293.7699141202943,184,aterrizaje,True,Heurística
+87,10087,281.00189786674343,179,aterrizaje,True,Heurística
+88,10088,248.12763316791745,193,aterrizaje,True,Heurística
+89,10089,239.45470988753846,428,aterrizaje,True,Heurística
+90,10090,270.22609391528397,194,aterrizaje,True,Heurística
+91,10091,269.6720275456394,178,aterrizaje,True,Heurística
+92,10092,308.5210412953276,240,aterrizaje,True,Heurística
+93,10093,310.656793682506,253,aterrizaje,True,Heurística
+94,10094,308.4523163181766,235,aterrizaje,True,Heurística
+95,10095,253.8738776116649,183,aterrizaje,True,Heurística
+96,10096,246.31643426864494,191,aterrizaje,True,Heurística
+97,10097,250.81518783098682,190,aterrizaje,True,Heurística
+98,10098,298.61203180080315,238,aterrizaje,True,Heurística
+99,10099,53.01757253280033,88,choque/salida,False,Heurística

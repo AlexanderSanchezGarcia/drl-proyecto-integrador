@@ -11,9 +11,12 @@ TSIA 7AV2 · Unidad III. Agente DRL entrenado, evaluado y demostrado en un entor
 .
 ├── notebooks/
 │   └── proyecto_integrador.ipynb   # ENTREGABLE: único notebook (secciones 0–7)
-├── models/                         # pesos entrenados (.pt) — modelo completo
-│   └── breve/                      # pesos del entrenamiento breve (no se versiona)
-├── results/                        # gráficas / CSV de métricas
+├── models/
+│   ├── completo/dqn_mejor.pt       # AGENTE ENTREGADO (mejor modelo según validación)
+│   ├── completo/dqn_final.pt       # último modelo del entrenamiento completo
+│   ├── semillas/s1..s3/            # entrenamientos extra para medir variabilidad
+│   └── breve/                      # entrenamiento breve (no se versiona)
+├── results/                        # CSV de entrenamiento/evaluación y gráficas (el video no se versiona)
 ├── scripts/
 │   └── check_env.py                # verificación del entorno
 ├── docs/
@@ -46,13 +49,17 @@ pip install -r requirements.txt
 
 ### Opción 3 — Google Colab
 Abrir el notebook en Colab y ejecutar la celda de la sección 0 (instala `swig` y `gymnasium[box2d]`).
-Subir `models/*.pt` o clonar el repo para usar los pesos entrenados.
+Para revisar sin reentrenar, clonar el repo o subir `models/` y `results/` junto a `notebooks/`.
 
 ## Uso del notebook
-En la sección 1 elegir `MODO`:
+El notebook se entrega **ya ejecutado**, con todas las salidas reales. Para volver a correrlo:
 
-| MODO | Qué hace |
-|---|---|
-| `"breve"` | Entrenamiento corto para la demo en vivo; guarda en `models/breve/` |
-| `"completo"` | Entrenamiento completo; guarda en `models/` |
-| `"recuperacion"` | Carga los pesos de `models/` y demuestra el agente **sin reentrenar** |
+| Opción (sección 1) | Qué hace | Tiempo aprox. (CPU) |
+|---|---|---|
+| `ENTRENAR_COMPLETO = True` | Entrena el modelo completo (500 000 pasos) y 3 semillas extra; sobrescribe `models/completo/` y `models/semillas/` | ≈ 7 min |
+| `ENTRENAR_COMPLETO = False` | **Recuperación/revisión:** carga los pesos y registros guardados, evalúa, grafica y demuestra sin reentrenar | ≈ 1 min |
+
+En ambos casos la sección 6.4 ejecuta un **entrenamiento breve** (30 000 pasos) que guarda en `models/breve/` y comprueba con MD5 que el modelo completo no se modifica.
+
+## Resultado principal
+Agente DQN (MLP 8-128-128-4) en 100 episodios de prueba nunca vistos: **retorno medio 267.3 ± 43.5, 97 % de episodios ≥ 200, 96 % de aterrizajes** (criterio de éxito: media ≥ 200). Referencias en los mismos episodios: aleatoria −177.6; heurística de Gymnasium 256.6.

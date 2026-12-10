@@ -3,6 +3,11 @@
 Fuente: `docs/referencia/TSIA_7AV2_Proyecto_Integrador_Instrucciones_y_Rubrica.docx`
 (Unidad III · Aprendizaje por refuerzo profundo).
 
+> **Actualización 10 dic:** se canceló la evaluación presencial. El profesor revisará solo lo
+> entregado. Consecuencia: el notebook se entrega **ejecutado con todas sus salidas** y la
+> "demostración" (entrenamiento breve + carga de pesos + agente en acción) debe quedar
+> visible dentro del propio notebook (salidas, gráficas, fotogramas y video).
+
 ## Resumen en 10 líneas
 
 1. **Qué**: implementar, entrenar, evaluar y demostrar un agente DRL en un entorno de Gymnasium.
@@ -63,11 +68,11 @@ implementación (C3) y reproducibilidad/demostración (C6)**.
 - [ ] Sección 6: entrenamiento breve (p. ej. 20–50 episodios) que guarde en **otra** ruta y muestre la pérdida/pesos cambiando.
 - [ ] Sección 7: conclusiones conectadas a los números reales.
 
-### Entrega y defensa
+### Entrega (sin defensa presencial)
 - [ ] Pesos en `models/` del repo (son pequeños, < 1 MB) y/o en Drive con enlace público.
 - [ ] Probar el notebook de cero en **Colab** (o en un entorno limpio) antes de entregar.
-- [ ] Ensayar: entrenamiento breve en vivo (< 2 min) + carga de pesos + demo.
-- [ ] Cada integrante repasa `docs/01_que_es_DRL.md` §7 (preguntas de defensa).
+- [ ] Dejar en el notebook la evidencia del entrenamiento breve, la carga de pesos y la demo (fotogramas + video).
+- [ ] Entregar el notebook **ejecutado** (con salidas) y revisar que se lea bien sin explicación oral.
 - [ ] Preguntar al profesor por las inconsistencias de la rúbrica y el medio de entrega.
 
 ## Calendario sugerido (hoy: miércoles 9 de diciembre)
@@ -78,5 +83,5 @@ implementación (C3) y reproducibilidad/demostración (C6)**.
 | Jue 10 | DQN implementado; entrenamiento breve funcionando; secciones 0–2 redactadas |
 | Vie 11 | Entrenamiento completo + evaluación + baselines; guardar pesos |
 | Sáb 12 | Gráficas, tabla de resultados, secciones 3–5 redactadas |
-| Dom 13 | Sección 6 (recuperación) probada en Colab limpio; conclusiones; ensayo de defensa |
+| Dom 13 | Sección 6 (recuperación) probada en Colab limpio; conclusiones; revisión final del notebook ejecutado |
 | Lun 14 | Margen; entrega antes de las 18:00 |
