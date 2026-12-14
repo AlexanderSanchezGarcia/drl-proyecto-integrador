@@ -18,11 +18,13 @@ TSIA 7AV2 · Unidad III. Agente DRL entrenado, evaluado y demostrado en un entor
 │   └── breve/                      # entrenamiento breve (no se versiona)
 ├── results/                        # CSV de entrenamiento/evaluación y gráficas (el video no se versiona)
 ├── scripts/
-│   └── check_env.py                # verificación del entorno
+│   ├── check_env.py                # verificación del entorno
+│   └── empaquetar_entrega.sh       # genera entrega/*.zip para subir a la plataforma
 ├── docs/
 │   ├── 01_que_es_DRL.md            # guía de conceptos + preguntas de defensa
 │   ├── 02_propuestas.md            # propuestas de entorno/algoritmo
 │   ├── 03_documento_y_rubrica.md   # análisis del documento, checklist, calendario
+│   ├── 04_guia_de_lectura.md       # orden sugerido para leer y entender el proyecto
 │   └── referencia/                 # instrucciones y rúbrica originales (.docx)
 ├── CLAUDE.md                       # contexto para Claude Code (incluye /orchestration con Gemini)
 ├── pyproject.toml / uv.lock        # dependencias (uv)
