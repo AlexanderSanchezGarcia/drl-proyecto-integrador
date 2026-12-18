@@ -25,6 +25,7 @@ TSIA 7AV2 · Unidad III. Agente DRL entrenado, evaluado y demostrado en un entor
 │   ├── 02_propuestas.md            # propuestas de entorno/algoritmo
 │   ├── 03_documento_y_rubrica.md   # análisis del documento, checklist, calendario
 │   ├── 04_guia_de_lectura.md       # orden sugerido para leer y entender el proyecto
+│   ├── 05_trabajo_futuro_QRL.md    # idea pendiente: DQN con circuito cuántico variacional
 │   └── referencia/                 # instrucciones y rúbrica originales (.docx)
 ├── CLAUDE.md                       # contexto para Claude Code (incluye /orchestration con Gemini)
 ├── pyproject.toml / uv.lock        # dependencias (uv)
